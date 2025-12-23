@@ -1,0 +1,34 @@
+{
+  "root": true,
+  "env": {
+    "browser": false,
+    "es6": true,
+    "node": true
+  },
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+    "project": ["./tsconfig.json"],
+    "sourceType": "module"
+  },
+  "ignorePatterns": [
+    ".eslintrc.js",
+    "gulpfile.js",
+    "jest.config.js",
+    "**/*.js",
+    "**/node_modules/**",
+    "**/dist/**"
+  ],
+  "plugins": [
+    "@typescript-eslint",
+    "n8n-nodes-base"
+  ],
+  "extends": [
+    "plugin:@typescript-eslint/recommended",
+    "plugin:n8n-nodes-base/community"
+  ],
+  "rules": {
+    "@typescript-eslint/no-explicit-any": "warn",
+    "@typescript-eslint/no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
+    "n8n-nodes-base/community-package-json-name-still-default": "off"
+  }
+}

@@ -1,0 +1,27 @@
+# Source files (only publish dist)
+nodes/
+credentials/
+test/
+
+# Config files
+.eslintrc.json
+.eslintrc.prepublish.js
+.prettierrc.json
+tsconfig.json
+gulpfile.js
+jest.config.js
+
+# Development
+.github/
+.vscode/
+.idea/
+coverage/
+
+# Git
+.git/
+.gitignore
+
+# Other
+*.log
+*.tmp
+*.zip
